@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quadratic Equation Solver</title>
+</head>
+<body>
+    <script>
+        // 步骤1：调用prompt获取a、b、c输入
+        let aInput = prompt("请输入系数 a（二次项系数，要求a>0）：");
+        let bInput = prompt("请输入系数 b（一次项系数）：");
+        let cInput = prompt("请输入系数 c（常数项）：");
+
+        // 步骤2：转换为数字（parseFloat可选，但必须做类型转换）
+        let a = parseFloat(aInput);
+        let b = parseFloat(bInput);
+        let c = parseFloat(cInput);
+
+        // 步骤3：计算判别式 delta = b² - 4ac
+        let delta = b * b - 4 * a * c;
+
+        // 步骤4：计算两个根（按题目公式）
+        let x1 = (-b + Math.sqrt(delta)) / (2 * a);
+        let x2 = (-b - Math.sqrt(delta)) / (2 * a);
+
+        // 步骤5：用alert展示结果
+        alert(`方程的两个根为：\nx1 = ${x1}\nx2 = ${x2}`);
+
+        // 步骤6：用console.log输出结果
+        console.log("系数 a =", a);
+        console.log("系数 b =", b);
+        console.log("系数 c =", c);
+        console.log("判别式 delta =", delta);
+        console.log("根 x1 =", x1);
+        console.log("根 x2 =", x2);
+    </script>
+</body>
+</html>
